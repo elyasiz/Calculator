@@ -1,0 +1,97 @@
+body {
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;
+}
+
+/* ➕ Tombol dark mode di pojok kanan atas */
+#toggle-theme {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #333;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.calculator {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px gray;
+}
+
+#display {
+  width: 100%;
+  height: 50px;
+  text-align: right;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 10px;
+}
+
+button {
+  height: 60px;
+  font-size: 20px;
+  border: none;
+  background: #e0e0e0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #d0d0d0;
+}
+
+/* ➕ Efek klik tombol */
+button:active {
+  background: #bbb;
+  transform: scale(0.95);
+}
+
+#history {
+  background: #f8f8f8;
+  border-radius: 10px;
+  padding: 10px;
+  height: 80px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+#history div {
+  margin-bottom: 5px;
+}
+
+/* ➕ Mode gelap */
+.dark-mode {
+  background: #222;
+  color: white;
+}
+
+.dark-mode .calculator {
+  background: #333;
+  box-shadow: 0 0 10px #555;
+}
+
+.dark-mode button {
+  background: #444;
+  color: #eee;
+}
+
+.dark-mode #history {
+  background: #555;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ➕ Tambahan fitur baru: Tombol dark mode -->
+  <button id="toggle-theme">🌙</button>
+
+  <!-- Kotak utama kalkulator -->
+  <div class="calculator">
+    
+    <!-- Layar kalkulator -->
+    <input type="text" id="display" disabled>
+
+    <!-- History -->
+    <div id="history"></div>
+
+    <!-- Kumpulan tombol-tombol kalkulator -->
+    <div class="buttons">
+      <!-- Baris 1 -->
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button>/</button>
+
+      <!-- Baris 2 -->
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button>*</button>
+
+      <!-- Baris 3 -->
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>-</button>
+
+      <!-- Baris 4 -->
+      <button>0</button>
+      <button>C</button>
+
+      <!-- ➕ Tambahan fitur baru: Tombol backspace -->
+      <button>←</button>
+
+      <button>+</button>
+
+      <!-- Baris 5 -->
+      <button>=</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
